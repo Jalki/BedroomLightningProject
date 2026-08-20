@@ -1,0 +1,110 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "34153ba2-ac38-48f0-bf4d-580675f91421")
+	(paper "A4")
+	(lib_symbols)
+	(text_box "Bedroom Lightning Project"
+		(exclude_from_sim no)
+		(at 93.98 12.7 0)
+		(size 110.49 6.35)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify top)
+		)
+		(uuid "93b5dd6e-6b3f-45aa-a1dd-f113cf7254bb")
+	)
+	(sheet
+		(at 40.64 68.58)
+		(size 25.4 29.21)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0fa7d9ea-1a73-4a3f-8b24-930106fd92eb")
+		(property "Sheetname" "Control Panel"
+			(at 40.64 67.8684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 40.64 98.3746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BedroomLightningProject"
+				(path "/34153ba2-ac38-48f0-bf4d-580675f91421"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 223.52 67.31)
+		(size 30.48 31.75)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f55262d3-8ba5-4990-80f7-68d01d8ef68e")
+		(property "Sheetname" "FollowerLightArray"
+			(at 223.52 66.5984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FLA.kicad_sch"
+			(at 223.52 99.6446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BedroomLightningProject"
+				(path "/34153ba2-ac38-48f0-bf4d-580675f91421"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
