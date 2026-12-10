@@ -1,0 +1,55 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.9 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="26.0.9">
+  <diagram name="Page-1" id="OInBUO1dx7QXgKj-Qxsj">
+    <mxGraphModel dx="1434" dy="884" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-1" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Master ESP32 Hardware Architecture&lt;/h1&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;align=center;" vertex="1" parent="1">
+          <mxGeometry x="195" width="445" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=classic;endFill=0;" edge="1" parent="1" source="WN4q3bx52AZ1UUrUNGBa-2" target="WN4q3bx52AZ1UUrUNGBa-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-2" value="Master&lt;div&gt;ESP32&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="325" y="280" width="200" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="WN4q3bx52AZ1UUrUNGBa-3" target="WN4q3bx52AZ1UUrUNGBa-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-3" value="Power Supply&lt;div&gt;Voltage Regulation&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="344" y="120" width="162.5" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="WN4q3bx52AZ1UUrUNGBa-4" target="WN4q3bx52AZ1UUrUNGBa-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-4" value="Light Sensor&lt;div&gt;ADC/I2C&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="120" width="162.5" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="WN4q3bx52AZ1UUrUNGBa-5" target="WN4q3bx52AZ1UUrUNGBa-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-5" value="TFT Display&lt;div&gt;SPI&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="120" width="162.5" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="WN4q3bx52AZ1UUrUNGBa-6" target="WN4q3bx52AZ1UUrUNGBa-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-6" value="Physical Controls&lt;div&gt;GPIO&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="480" width="162.5" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="WN4q3bx52AZ1UUrUNGBa-7" target="WN4q3bx52AZ1UUrUNGBa-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-7" value="Light Sensor&lt;div&gt;ADC/I2C&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="344" y="480" width="162.5" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="WN4q3bx52AZ1UUrUNGBa-8" target="WN4q3bx52AZ1UUrUNGBa-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WN4q3bx52AZ1UUrUNGBa-8" value="Touch Controller&lt;div&gt;SPI/I2C&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="480" width="162.5" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,43 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.9 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="26.0.9">
+  <diagram name="Page-1" id="K1tVqBMN5Y1F0rvfvDa2">
+    <mxGraphModel dx="1434" dy="884" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hYq9fXHbwAiuXoZGxcMM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="hYq9fXHbwAiuXoZGxcMM-1" target="hYq9fXHbwAiuXoZGxcMM-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hYq9fXHbwAiuXoZGxcMM-1" value="&lt;font style=&quot;font-size: 16px; color: rgb(0, 255, 0);&quot;&gt;&lt;b style=&quot;&quot;&gt;Level 0&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px; color: rgb(0, 255, 0);&quot;&gt;&lt;b&gt;System Architecture&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px; color: rgb(0, 255, 0);&quot;&gt;&lt;b style=&quot;&quot;&gt;BLP-BD0&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#990000;strokeColor=#d79b00;dashed=1;strokeWidth=4;perimeterSpacing=0;" vertex="1" parent="1">
+          <mxGeometry x="200" y="40" width="440" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="hYq9fXHbwAiuXoZGxcMM-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="hYq9fXHbwAiuXoZGxcMM-2" target="hYq9fXHbwAiuXoZGxcMM-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hYq9fXHbwAiuXoZGxcMM-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="hYq9fXHbwAiuXoZGxcMM-2" target="hYq9fXHbwAiuXoZGxcMM-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hYq9fXHbwAiuXoZGxcMM-2" value="&lt;font style=&quot;font-size: 16px; color: rgb(0, 76, 153);&quot;&gt;&lt;b style=&quot;&quot;&gt;Level 1&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px; color: rgb(0, 76, 153);&quot;&gt;&lt;b&gt;Functional Architecture&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px; color: rgb(0, 76, 153);&quot;&gt;&lt;b style=&quot;&quot;&gt;BLP-BD1&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3c800;strokeColor=#B09500;fontColor=#000000;dashed=1;dashPattern=8 8;strokeWidth=4;" vertex="1" parent="1">
+          <mxGeometry x="200" y="240" width="440" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="hYq9fXHbwAiuXoZGxcMM-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="hYq9fXHbwAiuXoZGxcMM-3" target="hYq9fXHbwAiuXoZGxcMM-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hYq9fXHbwAiuXoZGxcMM-3" value="Level 2&lt;div&gt;Hardware Architecture&lt;/div&gt;&lt;div&gt;Electrical Subsystems&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontColor=#FF8000;fillColor=#FFFF33;dashed=1;dashPattern=12 12;strokeWidth=2;strokeColor=#FF3399;" vertex="1" parent="1">
+          <mxGeometry x="80" y="470" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="hYq9fXHbwAiuXoZGxcMM-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="hYq9fXHbwAiuXoZGxcMM-4" target="hYq9fXHbwAiuXoZGxcMM-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hYq9fXHbwAiuXoZGxcMM-4" value="Level 2&lt;div&gt;Software Architecture&lt;/div&gt;&lt;div&gt;Firmware Subsystems&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontColor=#CC6600;fillColor=light-dark(#FFFF33,#006F6F);dashed=1;dashPattern=12 12;strokeWidth=2;strokeColor=#FF3399;" vertex="1" parent="1">
+          <mxGeometry x="550" y="470" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="hYq9fXHbwAiuXoZGxcMM-5" value="Level 3&lt;div&gt;Circuit Design&lt;/div&gt;&lt;div&gt;Drivers, interfaces, power&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontColor=#EA6B66;dashed=1;dashPattern=1 1;strokeWidth=2;fillColor=#1A1A1A;strokeColor=light-dark(#e81717, #ededed);" vertex="1" parent="1">
+          <mxGeometry x="80" y="630" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="hYq9fXHbwAiuXoZGxcMM-6" value="Level 3&lt;div&gt;Software Design&lt;/div&gt;&lt;div&gt;FSMs, Algorithms, Packets&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontColor=#EA6B66;dashed=1;strokeWidth=2;fillColor=#1A1A1A;strokeColor=light-dark(#e81717, #ededed);" vertex="1" parent="1">
+          <mxGeometry x="550" y="630" width="190" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
